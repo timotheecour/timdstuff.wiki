@@ -1,4 +1,4 @@
-[proposed in https://github.com/dlang/dmd/pull/7882#issuecomment-365218499]
+(originally proposed in https://github.com/dlang/dmd/pull/7882#issuecomment-365218499)
 
 ## motivation
 Oftentimes you want to apply compiler options only on a given scope, eg:
