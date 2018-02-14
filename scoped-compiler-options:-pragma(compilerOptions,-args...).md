@@ -18,6 +18,7 @@ https://nim-lang.org/docs/manual.html#pragmas-push-and-pop-pragmas
 {.pop.} # restore old settings
 ```
 
+## proposed syntax
 in D could look something like this, taking advantage of scoping rules of pragmas (3 types: single decl, all following decls, or inside {})
 ```d
 pragma(compilerOptions, "-debug"){
