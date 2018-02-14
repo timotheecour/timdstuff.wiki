@@ -29,7 +29,7 @@ pragma(compilerOptions, "-debug"){
 ## examples of useful compilerOptions flags
 arguments inside could be diverse, eg:
 "-noboundscheck -O -inline -debug -vtls -vgc"
-etc, sky is the limit (wherever it makes sense, not all options might make sense)
+etc, sky is the limit (wherever it makes sense, not all options might make sense, eg `-vcolumns`)
 
 ## other use case: dependency based compiler flags
 This also enables other interesting use cases, such as writing scripts without having to worry about using the right compiler flags
