@@ -1,5 +1,6 @@
-proposed in https://github.com/dlang/dmd/pull/7882#issuecomment-365218499
+[proposed in https://github.com/dlang/dmd/pull/7882#issuecomment-365218499]
 
+## motivation
 Oftentimes you want to apply compiler options only on a given scope, eg:
 
 * optimize a hotspot with aggressive optimizations (eg including -noboundscheck) without affecting rest of code which may keep all safety nets in place
