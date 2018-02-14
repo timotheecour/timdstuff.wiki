@@ -9,21 +9,22 @@ Oftentimes you want to apply compiler options only on a given scope, eg:
 Here's how nim does that:
 
 https://nim-lang.org/docs/manual.html#pragmas-push-and-pop-pragmas
-
+```nim
 #here's an example with a particular compile option (`checks:off`) being locally applied
 {.push checks: off.}
 # compile this section without runtime checks as it is speed critical
 # ... some code ...
 {.pop.} # restore old settings
+```
 
 in D could look something like this, taking advantage of scoping rules of pragmas (3 types: single decl, all following decls, or inside {})
-
+```
 pragma(compilerOptions, "-debug"){
   // compile this section with `-debug`
   // ... some code ...
 }
 // old settings restored
-
+```
 
 NOTE:
 arguments inside could be diverse, eg:
