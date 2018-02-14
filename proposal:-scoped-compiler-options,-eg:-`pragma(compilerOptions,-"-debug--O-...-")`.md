@@ -26,7 +26,7 @@ pragma(compilerOptions, "-debug"){
 // old settings restored
 ```
 
-NOTE:
+## examples of useful compilerOptions flags
 arguments inside could be diverse, eg:
 "-noboundscheck -O -inline -debug -vtls -vgc"
 etc, sky is the limit (wherever it makes sense, not all options might make sense)
