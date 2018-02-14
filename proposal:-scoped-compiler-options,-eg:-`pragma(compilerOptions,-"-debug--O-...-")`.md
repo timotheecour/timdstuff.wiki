@@ -33,7 +33,7 @@ etc, sky is the limit (wherever it makes sense, not all options might make sense
 This also enables other interesting use cases, such as writing scripts without having to worry about using the right compiler flags
 
 dmd -i main.d
-```
+```d
 module python_wrapper;
 version(with_pyd){
 // great for quick debugging; could be disallowed in production
