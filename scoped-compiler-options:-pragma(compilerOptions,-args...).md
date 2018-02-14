@@ -5,7 +5,7 @@ Oftentimes you want to apply compiler options only on a given scope, eg:
 
 * optimize a hotspot with aggressive optimizations (eg including -noboundscheck) without affecting rest of code which may keep all safety nets in place
 
-* apply debugging option `-debug` to only a scope (eg function, group of functions or a block etc) that you're interested in debugging because -debug has lots of side effects (eg bloat, runtime, verbosity)
+* apply debugging option `-debug` to only a scope (eg function, group of functions or a block etc) that you're interested in debugging because -debug has lots of [side effects](https://github.com/dlang/dmd/pull/7882#issuecomment-365491093) (eg bloat, runtime, verbosity)
 
 Here's how nim does that:
 
