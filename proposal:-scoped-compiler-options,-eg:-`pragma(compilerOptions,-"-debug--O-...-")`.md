@@ -18,7 +18,7 @@ https://nim-lang.org/docs/manual.html#pragmas-push-and-pop-pragmas
 ```
 
 in D could look something like this, taking advantage of scoping rules of pragmas (3 types: single decl, all following decls, or inside {})
-```
+```d
 pragma(compilerOptions, "-debug"){
   // compile this section with `-debug`
   // ... some code ...
@@ -37,13 +37,13 @@ dmd -i main.d
 ```d
 module python_wrapper;
 version(with_pyd){
-// great for quick debugging; could be disallowed in production
-pragma(compilerOptions, "-Ipyd/import -Lpyd/lib -L-lpython"): 
-// now we can use pyd without worrying 
-import pyd;
+  // great for quick debugging; could be disallowed in production
+  pragma(compilerOptions, "-Ipyd/import -Lpyd/lib -L-lpython"): 
+  // now we can use pyd without worrying 
+  import pyd;
 }
 else{
-// alternative implementation or even  `static assert(0);`
+  // alternative implementation or even  `static assert(0);`
 }
 ```
 
