@@ -47,4 +47,5 @@ else{
 }
 ```
 
+## syntax discussion
 Exact syntax is a separate topic ; eg one might want to use abstracted options if we want to work with multiple compilers, but strings are good because they're simple to generate at CT using library functions that could depend on version(ldc) or platform for eg.
