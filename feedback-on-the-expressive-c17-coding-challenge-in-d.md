@@ -70,6 +70,9 @@ maybe use defaultGetoptFormatter, enforce, and void main(...) ?
 => nothing in this paragraph explains why it could be faster ; maybe point to article that could support that or pointing to features like @pure, immutable, SIMD vectorization ; what else?
 also pointing to @ilya's work on mir: http://blog.mir.dlang.io/glas/benchmark/openblas/2016/09/23/glas-gemm-benchmark.html
 
+* Apart from the typical -O3 and -release flags
+=> Apart from LDC's typical...
+  
 * add to https://dlang.org/blog/
 
 * FYI on this updated 17 LOC rust example:
