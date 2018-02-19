@@ -77,7 +77,19 @@ however: doesn't `-release` imply -boundscheck=off ?
 
 shouldn't you add `-inline`? (and did u add that flag when getting benchmarks for D?)
 
-* add to https://dlang.org/blog/
+* would be nice if benchmark would be more transparent, eg how about:
+for benchmarks, these command lines were used:
+```
+rdmd --eval=... # generate test data
+ldc2 -inline -release -O3 ...
+# for rust: 
+`wget https://gist.githubusercontent.com/steveklabnik/ad0a33acc82e21ca3f763e4278ad31a5/raw/7f59dbf7a4a9d7c0a80ffca16427a5641c9f5905/main.rs -O rust.rs`
+...
+rustc -C opt-level=3 rust.rs
+# for C++: ...
+```
+
+* maybe add to https://dlang.org/blog/ ?
 
 * FYI on this updated 17 LOC rust example:
  https://www.reddit.com/r/programming/comments/7xih66/the_expressive_c17_coding_challenge_in_d/du8wdwo/ 
