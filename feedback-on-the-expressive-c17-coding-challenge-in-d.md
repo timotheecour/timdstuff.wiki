@@ -110,7 +110,13 @@ they're
 
 * don’t forget that the full language specification is readable in one evening.
 => compared to C++ specification (https://www.iso.org/standard/68564.html) and its 1605 pages
- 
+
+* It’s possible to do three easy tweaks to make I/O faster in D:
+
+=> maybe add corresponding speedup in your table?
+
+* curious whether `MmFile` can be used for output file (not just input file) as well to make it faster?
+
 * maybe add to https://dlang.org/blog/ ?
 
 * FYI on this updated 17 LOC rust example:
