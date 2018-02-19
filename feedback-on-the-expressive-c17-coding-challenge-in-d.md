@@ -70,9 +70,13 @@ maybe use defaultGetoptFormatter, enforce, and void main(...) ?
 => nothing in this paragraph explains why it could be faster ; maybe point to article that could support that or pointing to features like @pure, immutable, SIMD vectorization ; what else?
 also pointing to @ilya's work on mir: http://blog.mir.dlang.io/glas/benchmark/openblas/2016/09/23/glas-gemm-benchmark.html
 
-* Apart from the typical -O3 and -release flags
-=> Apart from LDC's typical...
-  
+* Apart from the typical -O3 and -release flags, the performance-savvy can use -boundscheck=off
+=> Apart from LDC's typical... (-O3 not in `dmd`)
+however: doesn't `-release` imply -boundscheck=off ?
+`-release   - Disables asserts, invariants, contracts and boundscheck `
+
+shouldn't you add `-inline`? (and did u add that flag when getting benchmarks for D?)
+
 * add to https://dlang.org/blog/
 
 * FYI on this updated 17 LOC rust example:
