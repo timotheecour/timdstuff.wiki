@@ -51,7 +51,7 @@ not sure we want to conflate RAII and reference counting; RAII can be done witho
 I find the code using `std.csv` actually less readable than main example so `cheating` seems inappropriate; also it's not a fair comparison since your std.csv based example (un-necessarily) uses `readText` (std.csv allows lazy range-based API IIRC); 
 * wondering if it could be made a bit more readable without `pipe` and with a bit more statements than 1 giant statement.
 
-## > Language  LoC Words Characters  Time
+* > Language  LoC Words Characters  Time
 IMO, best metric is number of tokens (which dscanner can get): invariant to size of variable names
 (not sure how to get with C++ or rust but u could leave entries as blank for these languages)
 
