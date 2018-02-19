@@ -60,5 +60,8 @@ IMO, best metric is number of tokens (which dscanner can get): invariant to size
 * std.getopt sample code
 maybe use defaultGetoptFormatter, enforce, and void main(...) ?
 
+* GDC (uses the GCC backend) - similar points as LDC
+=> (caveat: uses slightly out of date frontend) (in case users use GDC and expect to see all new dmd goodies)
+
 * FYI on this updated 17 LOC rust example:
  https://www.reddit.com/r/programming/comments/7xih66/the_expressive_c17_coding_challenge_in_d/du8wdwo/ 
