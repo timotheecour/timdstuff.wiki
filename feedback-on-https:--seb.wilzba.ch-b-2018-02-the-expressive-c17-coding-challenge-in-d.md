@@ -1,3 +1,5 @@
+feedback on https://seb.wilzba.ch/b/2018/02/the-expressive-c17-coding-challenge-in-d/
+
 * `enforce(colIndex >= 0, "Invalid column. Valid columns: %(%s, %)".format(lines.front));`
 how about using the simplest form in the the solution? (simpler is better in the main solution IMO)
 `enforce(colIndex >= 0, "Invalid column. Valid columns: %s".format(lines.front));`
