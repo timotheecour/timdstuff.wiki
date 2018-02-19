@@ -107,6 +107,9 @@ test your line with this
 
 * because there part of the testsuite
 they're
+
+* don’t forget that the full language specification is readable in one evening.
+=> compared to C++ specification (https://www.iso.org/standard/68564.html) and its 1605 pages
  
 * maybe add to https://dlang.org/blog/ ?
 
