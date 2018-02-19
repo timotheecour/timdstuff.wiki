@@ -66,5 +66,9 @@ maybe use defaultGetoptFormatter, enforce, and void main(...) ?
 * There’s also an excellent performance benchmark from Jon Degenhardt (member of eBay’s data science team) on how eBay’s tsv-utils 
 => both links point to same url https://github.com/eBay/tsv-utils-dlang/blob/master/docs/Performance.md
 
+* D code can be as fast as C++ and often is even faster 
+=> nothing in this paragraph explains why it could be faster ; maybe point to article that could support that or pointing to features like @pure, immutable, SIMD vectorization ; what else?
+also pointing to @ilya's work on mir: http://blog.mir.dlang.io/glas/benchmark/openblas/2016/09/23/glas-gemm-benchmark.html
+
 * FYI on this updated 17 LOC rust example:
  https://www.reddit.com/r/programming/comments/7xih66/the_expressive_c17_coding_challenge_in_d/du8wdwo/ 
