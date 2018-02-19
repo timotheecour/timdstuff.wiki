@@ -90,6 +90,24 @@ rustc -C opt-level=3 rust.rs
 # for C++: ...
 ```
 
+* shoot yourself in the feet 
+foot
+
+* 
+unittest {
+  assert(1 == 2);
+}
+=> maybe make it a passing unittest (eg: assert(1+1==2);)
+
+* to emit unittest block
+blocks
+
+* go ahead and test your line with you this
+test your line with this
+
+* because there part of the testsuite
+they're
+ 
 * maybe add to https://dlang.org/blog/ ?
 
 * FYI on this updated 17 LOC rust example:
