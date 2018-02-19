@@ -57,3 +57,5 @@ I find the code using `std.csv` actually less readable than main example so `che
 IMO, best metric is number of tokens (which dscanner can get): invariant to size of variable names
 (not sure how to get with C++ or rust but u could leave entries as blank for these languages)
 
+* FYI on this updated 17 LOC rust example:
+ https://www.reddit.com/r/programming/comments/7xih66/the_expressive_c17_coding_challenge_in_d/du8wdwo/ 
