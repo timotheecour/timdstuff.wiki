@@ -1,0 +1,57 @@
+* `enforce(colIndex >= 0, "Invalid column. Valid columns: %(%s, %)".format(lines.front));`
+how about using the simplest form in the the solution? (simpler is better in the main solution IMO)
+`enforce(colIndex >= 0, "Invalid column. Valid columns: %s".format(lines.front));`
+(u could add `%(%s, %)` in discussion)
+
+* `os.writefln("%-(%s,%)", lines.front);`
+how about the simpler:
+`os.writeln(lines.front.join(","));`
+(you could add the other way in discussion)
+
+* D scripts can be used as if they would be script files:
+./main.d input.csv city London output.csv
+
+=> in this discussion, you could show more common alternative ways, using: `dmd -run main.d input.csv city London output.csv` and `dmd main.d && ./main input.csv city London output.csv`
+
+* which needs to inherit from Throwable (the root of all exceptions),
+that's a bit inaccurate use of terminology, root of throwables is Throwable, which is common root for `Error` and `Exception`
+
+* will look up a function in the current namespace
+namespace sounds like C++; `scope` ? `module` ?
+
+* as th Expressive C++17 Coding Challenge h
+s/th/the/
+(did you use smthg like `aspell` to spell check?)
+
+* but it’s very similar to printf, although it does provide a few goodies like the special syntax for arrays %(%s, %).
+
+I would say the main difference is it's typesafe (you haven't mentioned that), since %s works with all types
+
+* How would such an error message look like?
+`??:? _Dmain [0x7a34b17f]`
+
+it's unfortunate that it doesn't show line numbers; ur other msg `It would just throw a nice Error:` does contain them; any way to use the compiler options that give line numbers for this printout?
+
+
+
+* partial!(reverseArgs!joiner, "_"),
+=> ","
+
+
+* foreach (line; lines.parallel)
+ => does that help with benchmark addressed in this blog? if so, maybe add the new performance numbers?
+
+* to do use a GC
+=> to use a GC
+
+* RAII is supported (e.g. File you saw earlier is reference-counted and automatically deallocates its buffer and close the file once all references are dead)
+not sure we want to conflate RAII and reference counting; RAII can be done without reference counting
+
+* don’t have a built-in CSV library, it felt like cheating:
+I find the code using `std.csv` actually less readable than main example so `cheating` seems inappropriate; also it's not a fair comparison since your std.csv based example (un-necessarily) uses `readText` (std.csv allows lazy range-based API IIRC); 
+* wondering if it could be made a bit more readable without `pipe` and with a bit more statements than 1 giant statement.
+
+## > Language  LoC Words Characters  Time
+IMO, best metric is number of tokens (which dscanner can get): invariant to size of variable names
+(not sure how to get with C++ or rust but u could leave entries as blank for these languages)
+
